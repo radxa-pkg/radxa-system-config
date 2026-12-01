@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = configure ] && getent passwd Debian-gdm >/dev/null; then
+    systemd-sysusers radxa-gdm3-video-group.conf
+fi
+
+#DEBHELPER#
