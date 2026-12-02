@@ -326,6 +326,15 @@ Depends: ${misc:Depends},
 Description: GDM3 config to disable sleep mode
  This package provides GDM3 config to disable sleep mode.
 
+Package: radxa-system-config-gdm3-video-group
+Architecture: all
+Priority: optional
+Depends: ${misc:Depends},
+Enhances: gdm3
+Description: Grant the GDM greeter access to video devices
+ This package adds the Debian-gdm user to the video group so the
+ greeter can access Mali GPU devices owned by that group.
+
 Package: radxa-system-config-rtc-is-ds1371
 Architecture: all
 Priority: optional
