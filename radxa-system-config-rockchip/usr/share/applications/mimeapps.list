@@ -4,3 +4,7 @@ x-scheme-handler/about=chromium.desktop
 x-scheme-handler/http=chromium.desktop
 x-scheme-handler/https=chromium.desktop
 x-scheme-handler/unknown=chromium.desktop
+video/mp2t=org.xfce.Parole.desktop
+video/mp4=org.xfce.Parole.desktop
+video/webm=org.xfce.Parole.desktop
+video/x-matroska=org.xfce.Parole.desktop

@@ -29,6 +29,7 @@ Package: radxa-system-config-rockchip
 Architecture: all
 Priority: optional
 Depends: radxa-system-config,
+         parole,
          radxa-system-config-gdm3-disable-sleep,
          ${misc:Depends},
 Description: Rockchip system config files
