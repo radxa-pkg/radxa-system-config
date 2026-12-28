@@ -1,3 +1,11 @@
+radxa-system-config (0.7.6) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * fix: prioritize using Parole to play videos on Rockchip
+  * feat: add optional GDM video group configuration
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 07:00:30 +0000
+
 radxa-system-config (0.7.5) noble; urgency=medium
 
   [ Wang Yongsen ]
